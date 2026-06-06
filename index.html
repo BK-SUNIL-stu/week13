@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BK SUNIL - Business Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="nav-menu">
+        <a href="#" aria-current="page">Home</a>
+        <a href="https://github.com" target="_blank">Github</a>
+        <a href="#">Portfolio</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <nav class="nav-menu">
+    <a href="#" aria-current="page">Overview</a>
+    <a href="#">knowledge</a>
+    <button id="theme-toggle" class="btn-toggle">🌓 Switch Theme</button>
+</nav>
+
+
+    <main>
+        <h1 id="main-title">Computer Engineering </h1>
+        <h2 class="university-name">SEOUL THEOLOGICAL UNIVERSITY</h2>
+        <div class="content-wrapper">
+           
+          <!-- Introduction Section Start -->
+<section class="introduction-section">
+<h3 class="intro-title">Introduction</h3>
+
+<div class="intro-container">
+    <!-- Golo Photo Ko Lagi -->
+    <div class="intro-photo">
+        <img src=" https://i.postimg.cc/YCG0x7bF/2026300030-BK-SUNIL.jpg" alt="Sunil BK">
+    </div>
+    
+    <!-- Intro Text -->
+    <div class="intro-text">
+        <p>
+            My name is Sunil BK from Nepal. I am a 22-year-old student currently studying at 
+            Seoul Theological University and living near Sosa, Bucheon.
+        </p>
+        <p>
+            Although my Korean is still developing, I am confident that I can perform my 
+            assigned tasks more diligently and responsibly than anyone else. I am quick with 
+            my hands, hardworking, and will follow the store rules strictly.
+        </p>
+        <p>
+            Thank you! I am passionate about learning coding like HTML, Java, CSS, 
+            and working on platforms like StackBlitz to build my developer skills.
+        </p>
+    </div>
+</div>
+</section>
+<!-- Introduction Section End -->
+            <!-- Card 1: Personal Info -->
+            <div class="card">
+                <div class="header">
+                    <div class="logo">HELLO AND NAMASTE</div>
+                </div>
+                
+
+                <div class="info">
+                    <h2 class="h1">BK SUNIL</h2>
+                    <p class="title">Department of Computer Engineering</p>
+                    <div class="contact-details">
+                        <p><strong>Email:</strong> sunil06@stu.ac.kr</p>
+                        <p><strong>Contact:</strong> 010-59291458</p>
+                        <p><strong>Location:</strong> Bucheon, South Korea</p>
+                    </div>
+                </div>
+                <div class="footer">
+                    <a href="https://github.com" target="_blank">GitHub</a>
+                    <a href="#">Google Sheet</a>
+                </div>
+            </div>
+
+            <!-- Card 2: Skills -->
+            <div class="card">
+                <div class="header" style="background: linear-gradient(135deg, #6366f1, #3b82f6);">
+                    <div class="logo">SKILLS & PROJECTS</div>
+                </div>
+                <div class="info">
+                    <h2 class="h1">TECH STACK</h2>
+                    <p class="title">Web Technology Learning</p>
+                    <div class="contact-details">
+                        <p>• HTML5 Semantic Tags</p>
+                        <p>• CSS Flexbox Layouts</p>
+                        <p>• Responsive WEb Design</p>
+                        <p>• UI/UX Refactoring</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- ================= Hobby Gallery Section ================= -->
+<section id="hobby-gallery" style="text-align: center; padding: 40px 20px; background-color: #f9f9f9; border-radius: 10px; margin: 20px auto; max-width: 600px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+    <h2 style="margin-bottom: 20px; color: #333;">My Hobby Gallery</h2>
+    
+    
+    <div class="gallery-container" style="margin-bottom: 20px;">
+        <img id="gallery-img" src="https://i.ibb.co/RTZh9YJT/1000046572.png" alt="My Hobby" style="width: 100%; max-width: 500px; height: 350px; object-fit: cover; border-radius: 8px; border: 3px solid #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.2);">
+    </div>
+
+    
+    <button id="next-btn" style="background-color: #007bff; color: white; border: none; padding: 12px 24px; font-size: 16px; border-radius: 5px; cursor: pointer; transition: background 0.3s ease;">
+        Next Photo ➜
+    </button>
+</section>
+        <div class="info">
+        <button id="msg-btn">Show Secret Message</button>
+        <p id="secret-text" style="display: none; margin-top: 10px;">Keep coding! 🚀</p>
+    </div>
+    <script src="script.js"></script>
+
+        <hr />
+        
+        <!-- Form section as seen in demo -->
+        <section class="message-section">
+            <h2>Leave a Message</h2>
+            <form>
+                <label>Name:</label>
+                <input type="text" placeholder="Your name" />
+                <label>Email:</label>
+                <input type="email" placeholder="Your email" />
+                <label>Message:</label>
+                <textarea rows="4" placeholder="Say anything..."></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
